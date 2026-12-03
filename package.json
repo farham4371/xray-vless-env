@@ -1,1 +1,1 @@
-{"name":"xray-vless-node","private":true,"scripts":{"build":"curl -L -o xray.zip https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip && unzip -o xray.zip xray && chmod +x xray","start":"PATH=$PWD:$PATH ./entrypoint.sh"}}
+{"name":"xray-vless-node","private":true,"scripts":{"build":"curl -L -o xray.zip https://github.com/XTLS/Xray-core/releases/download/v26.11.9/Xray-linux-64.zip && unzip -o xray.zip xray && chmod +x xray && chmod +x start.sh","start":"./start.sh"}}
